@@ -1,0 +1,16 @@
+
+# Angular build and cache
+.angular/
+dist/
+node_modules/
+
+# Logs
+npm-debug.log
+yarn-error.log
+
+# IDE files
+.vscode/
+.idea/
+
+# Environment
+*.env
