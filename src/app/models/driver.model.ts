@@ -31,3 +31,4 @@ export interface UpdateDriverRequest {
   licenseNumber?: string;
   isAvailable?: boolean;
 }
+

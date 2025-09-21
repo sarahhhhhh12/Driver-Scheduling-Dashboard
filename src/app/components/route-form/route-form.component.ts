@@ -377,3 +377,4 @@ export class RouteFormComponent implements OnInit {
     this.router.navigate(['/dashboard']);
   }
 }
+

@@ -55,3 +55,4 @@ export interface UpdateRouteRequest {
   assignedDriverId?: string;
   status?: RouteStatus;
 }
+

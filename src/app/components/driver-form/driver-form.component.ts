@@ -273,3 +273,4 @@ export class DriverFormComponent implements OnInit {
     this.router.navigate(['/dashboard']);
   }
 }
+

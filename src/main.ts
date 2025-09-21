@@ -12,3 +12,4 @@ bootstrapApplication(AppComponent, {
     importProvidersFrom(BrowserAnimationsModule, ReactiveFormsModule)
   ]
 }).catch(err => console.error(err));
+
